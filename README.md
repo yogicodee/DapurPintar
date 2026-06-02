@@ -3,6 +3,8 @@
 **DapurPintar AI** adalah asisten dapur modern berbasis kecerdasan buatan (AI) yang dirancang untuk membantu Anda mengelola rencana makan mingguan dan daftar belanja secara otomatis, efisien, dan personal.
 
 ![Kitchen Image](https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&q=80&w=1200)
+<img width="976" height="692" alt="image" src="https://github.com/user-attachments/assets/e099851e-8284-47fb-9418-ec56007e2aed" />
+
 
 ## ✨ Fitur Utama
 
